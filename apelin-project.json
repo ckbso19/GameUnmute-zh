@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "projectID": "1ee63db9-6611-4513-9b94-6900477b9ec2",
+  "kind": "workspace",
+  "buildSystem": "external",
+  "displayName": "静音模式游戏音频插件",
+  "autoName": false,
+  "external": {
+    "script": "apelin/build.sh",
+    "interpreter": "sh",
+    "arguments": []
+  }
+}

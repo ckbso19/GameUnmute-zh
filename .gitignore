@@ -1,0 +1,17 @@
+# 本地草稿与交接材料（不发布）
+handoff/
+dist/
+Attachments/
+tools/_tf/
+tools/_tf_src/
+tools/_raw.json
+tools/sbreload.bin
+tools/probe_*
+tools/preview_icon
+tools/preview_icon.c
+tools/makeicon
+tools/makeicon.c
+tools/fetch_tf*.js
+tools/icon_preview/
+tools/logo_pack/
+tools/Tool.entitlements
