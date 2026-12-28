@@ -7,8 +7,8 @@
 
 到 [Releases](https://github.com/ckbso19/GameUnmute-zh/releases) 下载对应包：
 
-- **roothide**：`com.ckbso19.gameunmute_<版本>_iphoneos-arm64e.deb`
-- **rootless**：`com.ckbso19.gameunmute_<版本>_iphoneos-arm64.deb`
+- **roothide（隐根）**：`com.ckbso19.gameunmute_<版本>_roothide-arm64e.deb`
+- **rootless（无根）**：`com.ckbso19.gameunmute_<版本>_rootless-arm64.deb`
 
 用包管理器（Sileo / Zebra / Irisin 等）安装，依赖 `mobilesubstrate`、`preferenceloader`。
 安装后进入「设置 ▸ 游戏静音解锁」。iOS 16 及以上。
