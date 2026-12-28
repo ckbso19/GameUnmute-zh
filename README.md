@@ -13,9 +13,10 @@
 用包管理器（Sileo / Zebra / Irisin 等）安装，依赖 `mobilesubstrate`、`preferenceloader`。
 安装后进入「设置 ▸ 游戏静音解锁」。iOS 16 及以上。
 
-**单独注入（不装包）**：下载仓库里的
-[inject/GameUnmute-inject.dylib](https://github.com/ckbso19/GameUnmute-zh/raw/main/inject/GameUnmute-inject.dylib)
-（arm64 + arm64e，始终启用、无设置页），用 TrollFools 等注入工具只注入到目标游戏
+**单独注入（不装包）**：从 [Releases](https://github.com/ckbso19/GameUnmute-zh/releases)
+下载 `GameUnmute-inject.dylib`（也可从仓库里取
+[inject/GameUnmute-inject.dylib](https://github.com/ckbso19/GameUnmute-zh/raw/main/inject/GameUnmute-inject.dylib)；
+arm64 + arm64e，始终启用、无设置页），用 TrollFools 等注入工具只注入到目标游戏
 （请使用新版 TrollFools）。
 
 遇到问题请到 [Issues](https://github.com/ckbso19/GameUnmute-zh/issues) 反馈，附上设备型号、iOS 版本、越狱环境和相关游戏的 bundle id。
